@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.0.1
+
+- Removida a secao de publicacao manual do README.
+- Adicionado link direto para downloads pela pagina de releases.
+- Atualizados metadados do pacote para o repositorio oficial.
+
 ## v1.0.0
 
 - Reestruturado como pacote Python instalavel.

@@ -12,8 +12,14 @@ TypeForge e uma ferramenta local para digitar automaticamente textos em outra ja
 
 ## Instalar
 
+Baixe a versao mais recente em:
+
+https://github.com/Doquinha771/TypeForge/releases/latest
+
+Depois instale o arquivo `.whl` baixado:
+
 ```powershell
-python -m pip install .
+python -m pip install typeforge-1.0.1-py3-none-any.whl
 ```
 
 ## Usar
@@ -43,14 +49,6 @@ Para gerar os artefatos de pacote:
 python -m pip install build
 python -m build
 ```
-
-## Publicacao sugerida
-
-1. Atualize `SEU-USUARIO` em `pyproject.toml`.
-2. Crie o repositorio no GitHub.
-3. Envie a branch principal.
-4. Crie uma tag, por exemplo `v1.0.0`.
-5. Publique os arquivos de `dist/` como assets da release.
 
 ## Licenca
 

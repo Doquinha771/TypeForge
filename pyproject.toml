@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "typeforge"
-version = "1.0.0"
+version = "1.0.1"
 description = "Ferramenta local para digitacao automatizada de texto com suporte a Unicode."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 authors = [
-  { name = "TypeForge" }
+  { name = "Doquinha771" }
 ]
 keywords = ["typing", "unicode", "automation", "flask"]
 classifiers = [
@@ -28,6 +28,10 @@ dependencies = [
   "pyautogui>=0.9.54",
   "pynput>=1.7.6"
 ]
+
+[project.urls]
+Repository = "https://github.com/Doquinha771/TypeForge"
+Releases = "https://github.com/Doquinha771/TypeForge/releases"
 
 [project.scripts]
 typeforge = "typeforge.app:main"
