@@ -1,15 +1,9 @@
 # Changelog
 
-## v1.0.1
-
-- Removida a secao de publicacao manual do README.
-- Adicionado link direto para downloads pela pagina de releases.
-- Atualizados metadados do pacote para o repositorio oficial.
-
 ## v1.0.0
 
-- Reestruturado como pacote Python instalavel.
-- Interface redesenhada para uso direto e minimalista.
-- Adicionado comando `typeforge`.
-- Adicionada validacao de entrada na API.
-- Adicionados testes automatizados e artefatos de distribuicao.
+- Script reestruturado como pacote Python instalavel.
+- Interface web minimalista e focada na digitacao automatizada.
+- Comando `typeforge` adicionado para execucao direta.
+- Validacao de entrada adicionada na API local.
+- Testes automatizados e artefatos de distribuicao configurados.
