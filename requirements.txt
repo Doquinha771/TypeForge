@@ -1,0 +1,4 @@
+Flask>=3.0,<4
+pynput>=1.7.7,<2
+Pillow>=10.4,<12
+pywebview>=5.3,<7

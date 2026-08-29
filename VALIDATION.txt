@@ -1,0 +1,16 @@
+TypeForge 1.0 V7 Base — Static validation
+
+Flask base preserved: OK
+pynput Unicode preserved: OK
+pyautogui removed: OK
+mouse failsafe preserved: OK
+pause support: OK
+global stop shortcut: OK
+ASCII PNG: OK
+ASCII GIF: OK
+ASCII HQ width: OK
+pywebview app: OK
+fullscreen app: OK
+clean Flask shutdown: OK
+no visible console build: OK
+100 MiB build limit: OK
