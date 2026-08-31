@@ -1,0 +1,14 @@
+TYPEFORGE 2.0.1
+
+Arquivos opcionais para o visual ASCII:
+
+idle.png
+running.gif
+
+Se presentes, são convertidos para ASCII. Para manter o aplicativo leve, prefira imagens pequenas e GIFs curtos.
+
+A identidade oficial desta versão está em:
+
+logo.png
+icon.png
+icon.ico

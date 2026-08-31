@@ -1,8 +1,20 @@
 # -*- mode: python ; coding: utf-8 -*-
 
+<<<<<<< HEAD
 from PyInstaller.utils.hooks import collect_data_files, collect_submodules
 
 datas = [("assets", "assets")]
+=======
+from pathlib import Path
+from PyInstaller.utils.hooks import collect_submodules
+
+assets = Path("assets")
+datas = []
+for name in ("icon.png", "idle.png", "running.gif"):
+    path = assets / name
+    if path.exists():
+        datas.append((str(path), "assets"))
+>>>>>>> fb11a00 (Hotfix 2.0.1)
 
 hiddenimports = [
     "webview",
@@ -11,12 +23,17 @@ hiddenimports = [
     "pynput.keyboard._win32",
     "pynput.mouse._win32",
     "PIL.Image",
+<<<<<<< HEAD
+=======
+    "PIL.ImageChops",
+>>>>>>> fb11a00 (Hotfix 2.0.1)
     "PIL.ImageOps",
     "PIL.ImageEnhance",
     "PIL.ImageFilter",
     "PIL.ImageSequence",
 ]
 
+<<<<<<< HEAD
 # pywebview dynamically chooses the Windows renderer.
 hiddenimports += collect_submodules("webview.platforms")
 
@@ -33,6 +50,14 @@ excludes = [
     "jupyter",
     "pytest",
     "selenium",
+=======
+hiddenimports += collect_submodules("webview.platforms")
+
+excludes = [
+    "PySide6", "PyQt5", "PyQt6", "tkinter",
+    "numpy", "pandas", "scipy", "matplotlib",
+    "IPython", "jupyter", "pytest", "selenium",
+>>>>>>> fb11a00 (Hotfix 2.0.1)
 ]
 
 a = Analysis(
